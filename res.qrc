@@ -1,0 +1,106 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/backgroud/checkBackground.png</file>
+        <file>res/backgroud/login.png</file>
+        <file>res/ico/background.png</file>
+        <file>res/ico/calendar.png</file>
+        <file>res/ico/check box.png</file>
+        <file>res/ico/check box-1.png</file>
+        <file>res/ico/complete.png</file>
+        <file>res/ico/complete1.png</file>
+        <file>res/ico/delete.png</file>
+        <file>res/ico/drop-down.png</file>
+        <file>res/ico/enlarge.png</file>
+        <file>res/ico/error.png</file>
+        <file>res/ico/exit.png</file>
+        <file>res/ico/exit1.png</file>
+        <file>res/ico/exit2.png</file>
+        <file>res/ico/export.png</file>
+        <file>res/ico/fault.png</file>
+        <file>res/ico/heat.png</file>
+        <file>res/ico/heatOscillation.png</file>
+        <file>res/ico/HeatSealingFil.png</file>
+        <file>res/ico/increase.png</file>
+        <file>res/ico/journal.png</file>
+        <file>res/ico/journal-hover.png</file>
+        <file>res/ico/logo.png</file>
+        <file>res/ico/logo1.png</file>
+        <file>res/ico/MagneticAbsorption.png</file>
+        <file>res/ico/narrow.png</file>
+        <file>res/ico/Oscillation.png</file>
+        <file>res/ico/oscillation1.png</file>
+        <file>res/ico/reduce.png</file>
+        <file>res/ico/Reset.png</file>
+        <file>res/ico/return.png</file>
+        <file>res/ico/search.png</file>
+        <file>res/ico/set up.png</file>
+        <file>res/ico/set up-hover.png</file>
+        <file>res/ico/sign out.png</file>
+        <file>res/ico/sign out-hover.png</file>
+        <file>res/ico/sign-.png</file>
+        <file>res/ico/start.png</file>
+        <file>res/ico/start-1.png</file>
+        <file>res/ico/start-2.png</file>
+        <file>res/ico/start-hover.png</file>
+        <file>res/ico/start-hover1.png</file>
+        <file>res/ico/start-Press.png</file>
+        <file>res/ico/start-Press1.png</file>
+        <file>res/ico/stop it.png</file>
+        <file>res/ico/stop it-1.png</file>
+        <file>res/ico/stop it-2.png</file>
+        <file>res/ico/stop it-hover.png</file>
+        <file>res/ico/stop it-hover1.png</file>
+        <file>res/ico/stop it-Press.png</file>
+        <file>res/ico/stop it-Press1.png</file>
+        <file>res/ico/stop.png</file>
+        <file>res/ico/suspend.png</file>
+        <file>res/ico/suspend--.png</file>
+        <file>res/ico/suspend-1.png</file>
+        <file>res/ico/suspend-hover.png</file>
+        <file>res/ico/suspend-hover1.png</file>
+        <file>res/ico/suspend-Press.png</file>
+        <file>res/ico/suspend-Press1.png</file>
+        <file>res/ico/thermometer_disable.png</file>
+        <file>res/ico/thermometer_enable.png</file>
+        <file>res/ico/Tips.png</file>
+        <file>res/ico/Ultraviolet.png</file>
+        <file>res/ico/Ultraviolet-hover.png</file>
+        <file>res/ico/user.png</file>
+        <file>res/ico/check/start up-Disable.png</file>
+        <file>res/ico/check/start-up.png</file>
+        <file>res/ico/check/stop it-Disable.png</file>
+        <file>res/ico/check/stop.png</file>
+        <file>res/ico/check/suspend.png</file>
+        <file>res/GL.qss</file>
+        <file>res/ico/heatsealfilm.png</file>
+        <file>res/ico/blowup-hover.svg</file>
+        <file>res/ico/blowup.png</file>
+        <file>res/ico/exitfullscreen.png</file>
+        <file>res/ico/fullscreen.png</file>
+        <file>res/images/normal/loadsuckercavity1.png</file>
+        <file>res/images/normal/loadsuckercavity3.png</file>
+        <file>res/ico/heatfilm1.png</file>
+        <file>res/ico/logo_hcsci.png</file>
+        <file>res/ico/warning.png</file>
+        <file>res/images/normal/loadtipheadcavity3.png</file>
+        <file>res/images/normal/loadtipheadcavity1.png</file>
+        <file>res/ico/logo_jianghan.png</file>
+        <file>carrierJson/gl01.json</file>
+        <file>carrierJson/gl_lite.json</file>
+        <file>res/images/normal/loadorigincavity1.png</file>
+        <file>res/images/normal/load96holescavity3.png</file>
+        <file>res/images/normal/load96holescavity1.png</file>
+        <file>res/images/normal/load48holescavity3.png</file>
+        <file>res/images/normal/load48holescavity1.png</file>
+        <file>res/images/normal/load48holes1cavity1.png</file>
+        <file>res/images/normal/third.png</file>
+        <file>res/images/normal/second.png</file>
+        <file>res/images/normal/fourth.png</file>
+        <file>res/images/normal/first.png</file>
+        <file>res/images/normal/fifth.png</file>
+        <file>res/images/normal/loadwastecavity3.png</file>
+        <file>res/images/normal/loadwastecavity1.png</file>
+        <file>res/ico/right.png</file>
+        <file>res/ico/left.png</file>
+    </qresource>
+</RCC>

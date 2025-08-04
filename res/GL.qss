@@ -1,0 +1,1794 @@
+﻿*{
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+    color:#FFFFFF;
+}
+
+#cavityTitleWidget QLabel
+{
+    font: normal normal 14px "Noto Sans S Chinese Medium";
+    color:#FFFFFF;
+}
+
+#LoadConsumeTemplateWidget #labText
+{
+    font: normal normal 14px "Noto Sans S Chinese Medium";
+    color:#FFFFFF;
+}
+
+CircleLabel{
+    font: normal normal 12px "Noto Sans S Chinese Medium";
+    color:#FFFFFF;
+
+}
+
+LoginWidget #LabEg{
+    font: normal bold 50px "Noto Sans S Chinese Medium";
+}
+
+LoginWidget #labText{
+    font: normal normal 40px "Noto Sans S Chinese Medium";
+}
+
+/**********下拉列表**********/
+QComboBox {
+        height: 30px;
+        border-radius: 4px;
+        border: 1px solid rgb(100, 100, 100);
+        color:#484848;
+        background:qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+        stop:0 #DDDDDD,
+        stop:1 #9D9D9D);
+        combobox-popup:0;
+}
+
+QComboBox:disabled
+{
+        color: #D5D5D5;
+        background-color: transparent;
+        border-style: solid;
+        border-color: #333333;
+        border-width: 1;
+}
+
+QComboBox QAbstractItemView
+{
+        color: #484848;
+        background-color: #D9D9D9;
+        border-style: solid;
+        border-color: #333333;
+        border-width: 1;
+}
+
+QComboBox QAbstractItemView::item {
+        height: 35px;
+        color: #484848;
+}
+
+QComboBox QAbstractItemView::item:hover
+{
+    color: #FFFFFF;
+    background-color: #757575;
+    border-style: solid;
+    border-color: #333333;
+    border-width: 1;
+}
+
+QComboBox::drop-down
+{
+    width: 25;
+    background-color: transparent;
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+}
+
+QComboBox::down-arrow
+{
+        border-image:url(":/res/ico/drop-down.png");
+}
+
+
+QComboBox::down-arrow:disabled
+{
+        width: 0;
+        height: 0;
+        border-style: none;
+}
+
+/**********QLabel**********/
+QLabel#mutableLab[light=false]
+{
+    color:#626262;
+}
+
+QLabel#mutableLab[light=true]
+{
+    color:rgb(255,255,255);
+}
+
+/**********QTableView**********/
+QTableView
+{
+    color: #D5D5D5;                                       /*表格内文字颜色*/
+    gridline-color: black;                              /*表格内框颜色*/
+    background-color: #797979;               			/*表格内背景色*/
+    alternate-background-color: #6A6A6A;
+    selection-color: white;                             /*选中区域的文字颜色*/
+    selection-background-color: rgb(143, 201, 202);        /*选中区域的背景色*/
+    border: 2px groove 0D0D0D;
+    border-radius: 0px;
+    padding: 2px 4px;
+}
+QTableView:item
+{
+    font: 13pt;
+}
+QHeaderView:section
+{
+    color: white;
+    background-color: #647878;
+    border: 1px solid #f6f7fa;
+    border-radius:0px;
+    border-color: #797979;
+}
+
+/*QTableView 左上角样式*/
+QTableView QTableCornerButton::section {
+    color: red;
+    background-color: rgb(64, 64, 64);
+    border: 5px solid #f6f7fa;
+    border-radius:0px;
+    border-color: rgb(64, 64, 64);
+ }
+
+QHeaderView {
+    color: white;
+    font: bold 10pt;
+    background-color: rgb(108, 108, 108);
+    border: 0px solid rgb(144, 144, 144);
+    border:0px solid rgb(191,191,191);
+    border-left-color: rgba(255, 255, 255, 0);
+    border-top-color: rgba(255, 255, 255, 0);
+    border-radius:0px;
+}
+
+/**********QSpinBox**********/
+QSpinBox,QDoubleSpinBox
+{
+    border-radius: 4px;
+    background-color: #D9D9D9;
+    color: #646464
+}
+
+QSpinBox:hover,QDoubleSpinBox:hover
+{
+    background-color: #FFFFFF;
+}
+
+QSpinBox:disabled,QDoubleSpinBox:disabled
+{
+    color:#777777;
+    background:transparent;
+}
+
+QSpinBox::up-button,QSpinBox::down-button,QDoubleSpinBox:up-button,QDoubleSpinBox:down-button
+{
+    width:0px;
+}
+
+QLabel#greenLab
+{
+    color: #0AEEEE;
+}
+
+/**********QMenu**********/
+QMenu{
+  background:#D9D9D9;
+  border:none;
+}
+QMenu::item{
+  padding:11px 5px;
+  color:rgb(0,0,0);
+  font-size:14px;
+}
+QMenu::item:hover{
+  color:rgb(255,255,255);
+  background-color:#767676;
+}
+QMenu::item:selected{
+  color:rgb(255,255,255);
+  background-color:#767676;
+}
+/**********QDateEdit\QTimeEdit**********/
+QDateEdit,QTimeEdit,QDateTimeEdit
+{
+    border-radius: 4px;
+    font-size:16px;
+    background-color: #D9D9D9;
+    color: #646464
+}
+
+QDateEdit:disabled,QTimeEdit:disabled,QDateTimeEdit:disabled
+{
+    border-radius: 4px;
+    font-size:16px;
+    color:#FFFFFF;
+    background:transparent;
+}
+
+QDateEdit::up-button,QDateEdit::down-button,QTimeEdit:up-button,QTimeEdit:down-button,QDateTimeEdit:up-button,QDateTimeEdit:down-button
+{
+        width:0px;
+}
+
+/**********图片按钮**********/
+QPushButton#btnEnLarge
+{
+    border-image: url(:/res/ico/enlarge.png);
+}
+
+
+QPushButton#btnStartorPause1[state=true]
+{
+    border-image: url(:/res/ico/start.png);
+}
+
+QPushButton#btnStartorPause1:hover[state=true]
+{
+    border-image: url(:/res/ico/start-hover.png);
+}
+
+QPushButton#btnStartorPause1:pressed[state=true]
+{
+    border-image: url(:/res/ico/start-Press.png);
+}
+
+QPushButton#btnStartorPause1:disabled[state=true]
+{
+    border-image: url(:/res/ico/start-1.png);
+}
+
+QPushButton#btnStartorPause1[state=false]
+{
+    border-image: url(:/res/ico/suspend.png);
+}
+
+QPushButton#btnStartorPause1:hover[state=false]
+{
+    border-image: url(:/res/ico/suspend-hover.png);
+}
+
+QPushButton#btnStartorPause1:pressed[state=false]
+{
+    border-image: url(:/res/ico/suspend-Press.png);
+}
+
+QPushButton#btnStop1
+{
+    border-image: url(:/res/ico/stop it.png);
+}
+
+QPushButton#btnStop1:hover
+{
+    border-image: url(:/res/ico/stop it-hover.png);
+}
+
+QPushButton#btnStop1:pressed
+{
+    border-image: url(:/res/ico/stop it-Press.png);
+}
+
+QPushButton#btnStop1:disabled
+{
+    border-image: url(:/res/ico/stop it-1.png);
+}
+
+QPushButton#btnStartorPause2[state=true]
+{
+    border-image: url(:/res/ico/start-2.png);
+}
+
+QPushButton#btnStartorPause2:hover[state=true]
+{
+    border-image: url(:/res/ico/start-hover1.png);
+}
+
+QPushButton#btnStartorPause2:pressed[state=true]
+{
+    border-image: url(:/res/ico/start-Press1.png);
+}
+
+QPushButton#btnStartorPause2:disabled[state=true]
+{
+    border-image: url(:/res/ico/start-1.png);
+}
+
+QPushButton#btnStartorPause2[state=false]
+{
+    border-image: url(:/res/ico/suspend-1.png);
+}
+
+QPushButton#btnStartorPause2:hover[state=false]
+{
+    border-image: url(:/res/ico/suspend-hover1.png);
+}
+
+QPushButton#btnStartorPause2:pressed[state=false]
+{
+    border-image: url(:/res/ico/suspend-Press1.png);
+}
+
+QPushButton#btnStop2
+{
+    border-image: url(:/res/ico/stop it-2.png);
+}
+
+QPushButton#btnStop2:hover
+{
+    border-image: url(:/res/ico/stop it-hover1.png);
+}
+
+QPushButton#btnStop2:pressed
+{
+    border-image: url(:/res/ico/stop it-Press1.png);
+}
+
+QPushButton#btnStop2:disabled
+{
+    border-image: url(:/res/ico/stop it-1.png);
+}
+
+QPushButton#btnCheckStartAndPause[state=true]
+{
+    border-image: url(:/res/ico/check/start-up.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause:hover[state=true]
+{
+    border-image: url(:/res/ico/check/start-up.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause:pressed[state=true]
+{
+    border-image: url(:/res/ico/check/start-up.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause:disabled[state=true]
+{
+    border-image: url(:/res/ico/check/start up-Disable.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause[state=false]
+{
+    border-image: url(:/res/ico/check/suspend.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause:hover[state=false]
+{
+    border-image: url(:/res/ico/check/suspend.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStartAndPause:pressed[state=false]
+{
+    border-image: url(:/res/ico/check/suspend.png);
+    background:transparent;
+}
+
+QPushButton#btnCheckStop
+{
+    border-image: url(:/res/ico/check/stop.png);
+}
+
+QPushButton#btnCheckStop:hover
+{
+    border-image: url(:/res/ico/check/stop.png);
+}
+
+QPushButton#btnCheckStop:pressed
+{
+    border-image: url(:/res/ico/check/stop.png);
+}
+
+QPushButton#btnCheckStop:disabled
+{
+    border-image: url(:/res/ico/check/stop it-Disable.png);
+}
+/**********普通按钮**********/
+QPushButton#grayBtn,SysParamWidget QPushButton
+{
+    border-radius: 4px;
+    color: #646464;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #DFDFDF,
+                                                                        stop:1 #B2B2B2);
+}
+
+QPushButton#grayBtn:hover,SysParamWidget QPushButton:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#grayBtn:pressed,SysParamWidget QPushButton:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+QPushButton#grayBtn:disabled,SysParamWidget QPushButton:disabled
+{
+    border-radius: 4px;
+    border: 0;
+    color:#CACACA;
+    background-color:#DFDFDF
+}
+
+QPushButton#blueBtn
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #04D7D7,
+                                                                        stop:1 #018888);
+}
+
+QPushButton#blueBtn:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#blueBtn:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+QPushButton#blueBtn:disabled
+{
+    border-radius: 4px;
+    border: 0;
+    color:#CACACA;
+    background-color:#DFDFDF
+}
+
+
+
+QPushButton#blueBtn2
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00BBBB,
+                                                                        stop:1 #008888);
+}
+
+QPushButton#blueBtn2:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#blueBtn2:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+QPushButton#blueBtn2:disabled
+{
+    border-radius: 4px;
+    border: 0;
+    color:#CACACA;
+    background-color:#DFDFDF
+}
+
+
+QPushButton#settingblueBtn
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top:1px solid #797979;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    border-bottom: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #868686,
+                                                                        stop:1 #6e6e6e);
+}
+
+QPushButton#settingblueBtn:hover,QPushButton#settingblueBtn:pressed,QPushButton#settingblueBtn:checked
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top:1px solid #797979;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    border-bottom: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,
+                                                                        stop:0 #04D7D7,
+                                                                        stop:1 #018888);
+}
+
+
+#btnOtherOperation
+{
+    border-radius: 4px;
+    border: 0;
+    color: #646464;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                        stop:0 #DDDDDD,
+                        stop:1 #9D9D9D);
+}
+
+QPushButton#btnOtherOperation:open {
+      background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                        stop: 0 #dadbde, stop: 1 #f6f7fa);
+}
+
+QPushButton#btnOtherOperation::menu-indicator {
+      subcontrol-origin: padding;
+      subcontrol-position: bottom right;
+  }
+
+QPushButton#btnOtherOperation::menu-indicator:pressed, QPushButton#btnOtherOperation::menu-indicator:open {
+      position: relative;
+      top: 2px; left: 2px; /* shift the arrow by 2 px */
+  }
+
+QPushButton#labButton,QPushButton#labButton:hover,QPushButton#labButton:pressed
+{
+    color:#0AEEEE;
+    background-color:transparent;
+    text-align: left;
+}
+
+/**********输入框**********/
+QLineEdit {
+        border-radius: 4px;
+        border: 1px solid rgb(100, 100, 100);
+        background: #D9D9D9;
+        color: #646464
+}
+
+QLineEdit:hover,QLineEdit:focus
+{
+    background:white;
+}
+
+QLineEdit:disabled
+{
+    background:transparent;
+}
+/*
+QLineEdit:enabled {
+        color: rgb(175, 175, 175);
+}
+QLineEdit:enabled:hover, QLineEdit:enabled:focus {
+        color: rgb(230, 230, 230);
+}
+QLineEdit:!enabled {
+        color: rgb(155, 155, 155);
+}
+*/
+
+
+
+
+/**********主窗口 MainWidget**********/
+/**********mainTopWidget**********/
+QWidget#mainTopWidget
+{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,
+                                                                        stop:0 #5B5B5B,
+                                                                        stop:0.5 #808080
+                                                                        stop:1 #5B5B5B);
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton
+{
+    color:#ffffff;
+    border: 0;
+    font: normal bold 24px "Noto Sans S Chinese Medium";
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton:hover
+{
+    color:#00BBBB;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    background-color:#4F4F4F;
+    font: normal bold 24px "Noto Sans S Chinese Medium";
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton:pressed
+{
+    color:#00BBBB;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    background-color:#4F4F4F;
+    font: normal bold 24px "Noto Sans S Chinese Medium";
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnOperator
+{
+    qproperty-icon:url(:/res/ico/user.png);
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnUltraviolet
+{
+    qproperty-icon:url(:/res/ico/Ultraviolet.png);
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnSetting
+{
+    qproperty-icon:url(:/res/ico/set up.png);
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnRecord
+{
+    qproperty-icon:url(:/res/ico/journal.png);
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnExit
+{
+    qproperty-icon:url(:/res/ico/sign out.png);
+}
+
+#MainWidget QWidget#mainTopWidget QLabel
+{
+    color:#ffffff;
+    border: 0;
+    font: normal bold 24px "Noto Sans S Chinese Medium";
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnWarning{
+background-image: url(:/res/ico/warning.png) !important;
+background-color: transparent !important;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnWarning:hover{
+background-image: url(:/res/ico/warning.png) !important;
+background-color: transparent !important;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#MainWidget QWidget#mainTopWidget QPushButton#btnWarning:pressed {
+    background-image: url(:/res/ico/warning.png) !important;
+    background-color: transparent !important;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+QPushButton#blowUp
+{
+    image: url(:/res/ico/blowup.png);
+}
+
+QPushButton#blowUp:hover,QPushButton#blowUp:pressed
+{
+    background-color:#008888;
+    image: url(:/res/ico/blowup-hover.svg);
+}
+
+
+#firstCavityTopWidget[bordertype="blue"]
+{
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+    background-color:rgb(62,62,62);
+    border-top:2px solid #008888;
+    border-left:2px solid #008888;
+    border-right:2px solid #008888;
+}
+
+#firstCavityTopWidget[bordertype="green"]
+{
+    background-color:rgb(62,62,62);
+    border-top:2px solid #56c400;
+    border-left:2px solid #56c400;
+    border-right:2px solid #56c400;
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+}
+
+#firstCavityTopWidget[bordertype="gray"]
+{
+    background-color:rgb(62,62,62);
+    border-top:2px solid #9F9F9F;
+    border-left:2px solid #9F9F9F;
+    border-right:2px solid #9F9F9F;
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+}
+
+#firstCavityLeftContentWidget[bordertype="blue"]
+{
+    background-color:rgb(62,62,62);
+}
+
+#firstCavityLeftContentWidget[bordertype="green"]
+{
+    background-color:rgb(62,62,62);
+}
+
+#firstCavityLeftContentWidget[bordertype="gray"]
+{
+    background-color:rgb(62,62,62);
+}
+
+#firstCavityRightContentWidget[bordertype="blue"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #008888;
+}
+
+#firstCavityRightContentWidget[bordertype="green"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #56c400;
+}
+
+#firstCavityRightContentWidget[bordertype="gray"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #9F9F9F;
+}
+
+#firstCavityBottomWidget[bordertype="blue"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #008888;
+    border-left:2px solid #008888;
+    border-right:2px solid #008888;
+}
+
+#firstCavityBottomWidget[bordertype="green"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #56c400;
+    border-right:2px solid #56c400;
+    border-left:2px solid #56c400;
+}
+
+#firstCavityBottomWidget[bordertype="gray"]
+{
+    background-color:rgb(62,62,62);
+    border-bottom:2px solid #9F9F9F;
+    border-right:2px solid #9F9F9F;
+    border-left:2px solid #9F9F9F;
+}
+
+#variableBorder[bordertype="blue"]
+{
+    background-color:rgb(62,62,62);
+    border:2px solid #00BBBB;
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+}
+
+#variableBorder[bordertype="green"]
+{
+    background-color:rgb(62,62,62);
+    border:2px solid #13b310;
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+}
+
+#variableBorder[bordertype="gray"]
+{
+    background-color:rgb(62,62,62);
+    border:2px solid #9F9F9F;
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+}
+
+QLabel#labState
+{
+    background-color:rgb(91,91,91);
+}
+
+QLabel#variableLabel[bordertype="gray"]
+{
+    background-color:rgb(117,117,117);
+    border: 3px solid rgb(89, 89, 89);
+    font: normal normal 14px "Noto Sans S Chinese Medium";
+}
+
+QLabel#variableLabel[bordertype="green"]
+{
+    background-color:rgb(86,196,0);
+    border: 3px solid rgb(31,244,19);
+    font: normal normal 14px "Noto Sans S Chinese Medium";
+}
+
+QLabel#variableLabel[bordertype="blue"]
+{
+    background-color:rgb(26,187,186);
+    border: 3px solid #00BBBB;
+    font: normal normal 14px "Noto Sans S Chinese Medium";
+}
+
+QLabel#labprocess2
+{
+    background-color:#5A625A;
+    color: white;
+}
+
+QWidget#colWidgetLine
+{
+    border-right: 1px solid rgb(100, 100, 100);
+}
+
+QWidget#Table_Two,QWidget#beadsWidget
+{
+    border-left: 1px solid rgb(100, 100, 100);
+    border-right: 1px solid rgb(100, 100, 100);
+}
+
+QWidget#firstProcess[Active=false]
+{
+    background-color:#485353;
+}
+
+QWidget#firstProcess[Active=true]
+{
+    background-color:#485353;
+}
+
+
+QWidget#secondProcess[Active=false]
+{
+    background-color:#434A43;
+}
+
+QWidget#mainContentWiget
+{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #686868,
+                                                                        stop:1 #484848);
+}
+
+QWidget#legendContentWidget
+{
+    background-color:rgb(62,62,62);
+}
+
+QWidget#cavityTitleWidget,QWidget#topTitleWgt
+{
+    border-top-left-radius : 5px;
+    border-top-right-radius : 5px;
+    background-color:rgb(86,96,96);
+}
+
+QWidget#TitleBarWidget2
+{
+    background-color:rgb(89,97,100);
+}
+
+QWidget#tipwidget
+{
+    background-color:rgb(95,76,50);
+}
+
+/**********HeatPcrWidget**********/
+HeatPcrWidget[light="false"] QLabel
+{
+    color:#626262;
+}
+
+HeatPcrWidget[light="true"] QLabel
+{
+    color:#FFFFFF;
+}
+
+HeatPcrWidget QLabel#mutableTempLab:disabled
+{
+    color:#626262;
+}
+
+HeatPcrWidget QLabel#mutableTempLab:enabled
+{
+    color:#0AEEEE;
+}
+
+
+/**********弹窗类**********/
+OptionDialog,MessageDialog,ShutDownOptionDialog,CountDownDialog,PromptDialog，DuplicateDialog, FaultInfoDialog
+{
+    border-radius: 4px;
+    border: 1px solid #D7D7D7;
+    background-color:rgb(106,106,106);
+}
+OptionDialog QWidget#TitleWidget,MessageDialog QWidget#TitleWidget,PromptDialog QWidget#TitleWidget,DuplicateDialog QWidget#TitleWidget,FaultInfoDialog QWidget#TitleWidget
+{
+    border-top-left-radius : 4px;
+    border-top-right-radius : 4px;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 rgb(107,107,107),
+                                                                        stop:1 rgb(94,94,94));
+}
+
+OptionDialog QWidget#ContentWidget,MessageDialog QWidget#ContentWidget,DuplicateDialog QWidget#ContentWidget,FaultInfoDialog QWidget#ContentWidget,PromptDialog QWidget#ContentWidget
+{
+    border-bottom-left-radius : 4px;
+    border-bottom-right-radius : 4px;
+    background-color:rgb(106,106,106);
+}
+
+OptionDialog QLabel,MessageDialog QLabel,DuplicateDialog QLabel,FaultInfoDialog QLabel
+{
+    font: normal normal 18px "Noto Sans S Chinese Medium";
+    color: #D7D7D7;
+}
+
+OptionDialog QPushButton,MessageDialog QPushButton,PromptDialog QPushButton,DuplicateDialog QPushButton,FaultInfoDialog QPushButton
+{
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+    color: #D7D7D7;
+}
+
+/*****************故障弹窗************************/
+QPushButton#btnMore
+{
+    color: rgb(64, 158, 255);
+    font-size: 16px;
+}
+
+QPushButton#btnMore:hover
+{
+    background-color: rgb(100, 100, 100);
+    border-radius: 5px;
+}
+
+/**********QDialog**********/
+QDialog #DIALOGTITLE
+{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 rgb(107,107,107),
+                                                                        stop:1 rgb(94,94,94));
+}
+
+QDialog #DIALOGCONTENT
+{
+    background-color:rgb(106,106,106);
+}
+
+/*View Model*/
+HeatPcrWidget
+{
+    background-color:#262626;
+    border: 1px solid rgb(79, 79, 79);
+}
+
+/**********CheckSelfWidget**********/
+CheckWidget
+{
+    border-image: url(:/res/backgroud/login.png);
+}
+
+CheckWidget QLabel
+{
+    color:#FFFFFF;
+    font: normal normal 20px "Noto Sans S Chinese Medium";
+}
+
+/**********LoginWidget**********/
+LoginWidget
+{
+    border-image: url(:/res/backgroud/login.png);
+}
+
+LoginWidget QPushButton
+{
+    font: normal bold 26px "Noto Sans S Chinese Medium";
+}
+
+LoginWidget QLabel
+{
+    color:#FFFFFF;
+    font: normal normal 26px "Noto Sans S Chinese Medium";
+}
+
+#LoginCenterWidget
+{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,
+                                                                        stop:0 rgba(55,236,236,40),
+                                                                        stop:1 rgba(0,187,187,40));
+border:1px solid qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,
+stop:0 rgba(4,215,215,200),
+stop:1 rgba(1,136,136,200));
+}
+
+#LoginCenterFrame
+{
+background-color:#37ecec;
+
+border:3px solid rgb(1,136,136);
+}
+
+#LoginWidget QLineEdit {
+        border-radius: 4px;
+        height: 50px;
+        border: 1px solid rgb(100, 100, 100);
+        background: #e5ffff;
+}
+
+QPushButton#ClosetBtn
+{
+    border-image: url(:/res/ico/exit.png);
+}
+
+QPushButton#ClosetBtn:hover
+{
+    border-image: url(:/res/ico/exit1.png);
+}
+
+QPushButton#ClosetBtn:pressed
+{
+    border-image: url(:/res/ico/exit2.png);
+}
+
+QPushButton#ClosetBtn:disabled
+{
+    border-image: url(:/res/ico/stop it-1.png);
+}
+/*********腔室一******************/
+#LoadingSuckerLargeWidget,LoadThirdChamberLargeWidget
+{
+    background-color:rgb(62,62,62);
+}
+
+QLabel#labLoadTopBar,QWidget#LoadTopWidget
+{
+    color:#FFFFFF;
+    font: normal bold 18px "Noto Sans S Chinese Medium";
+    background-color:#566060;
+}
+
+LoadOriginalPipe
+{
+    background-color:#3E3E3E;
+}
+
+LoadOriginalPipe CusCircleLabel,CustomReagentWidget CusCircleLabel
+{
+    font-size: 12px;
+    color:#000000;
+}
+/*********loadconsumeDlg******************/
+
+LoadConsumeTemplateWidget
+{
+    background-color:rgb(106,106,106);
+}
+
+LoadConsumeWidget,LoadCavity3ConsumeWidget,LoadLiteConsumeWidget,ImportWaitWidget
+{
+    border-radius: 4px;
+    border: 1px solid #D7D7D7;
+    background-color:rgb(62,62,62);
+}
+
+LoadConsumeWidget QWidget#TitleWidget,LoadCavity3ConsumeWidget QWidget#TitleWidget,LoadLiteConsumeWidget QWidget#TitleWidget,ImportWaitWidget QWidget#TitleWidget
+{
+border-top-left-radius : 4px;
+border-top-right-radius : 4px;
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 rgb(107,107,107),
+                                                                        stop:1 rgb(94,94,94));
+}
+
+LoadConsumeWidget QWidget#ContentWidget
+{
+border-bottom-left-radius : 4px;
+border-bottom-right-radius : 4px;
+    background-color:rgb(62,62,62);
+}
+
+loadconsumeDlg #bottomWidget
+{
+    background-color:transparent;
+}
+
+QPushButton#btnMaxOrNormal[fullscreen=false]
+{
+    border-image: url(:/res/ico/fullscreen.png);
+    background:transparent;
+}
+
+QPushButton#btnMaxOrNormal[fullscreen=true]
+{
+    border-image: url(:/res/ico/exitfullscreen.png);
+    background:transparent;
+}
+
+/*********设置 SettingsWidget******************/
+#mainStackWidget
+{
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #656565,
+                                                                        stop:1 #404040);
+}
+
+#line,#line_2,#line_3
+{
+    border-top: 1px dashed;
+    border-color: #CECECE;
+}
+
+#contentWidget
+{
+    background-color:#535353;
+    border: 1px solid #CECECE;
+    border-radius:4px;
+}
+
+/***************运行参数界面******************/
+#treeWidget
+{
+    background-color:#535353;
+    border: 1px solid #CECECE;
+    border-radius:4px;
+}
+#treeWidget::item
+{
+    spacing: 10px;
+}
+
+#leftBarWidget
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    background-color:#666666;
+    border: 1px solid #797979;
+}
+
+QLabel#labNavigationSetting
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    font: normal bold 26px "Noto Sans S Chinese Medium";
+    color:white;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,
+                                                                    stop:0 #02D7D5,
+                                                                    stop:1 #04A39E);
+}
+
+#leftBarWidget QPushButton
+{
+    color:#ffffff;
+    border:0px;
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+}
+
+#leftBarWidget QPushButton:hover,#leftBarWidget QPushButton:pressed,#leftBarWidget QPushButton:checked
+{
+    color:#00BBBB;
+    border:0px;
+    background-color:#4F4F4F;
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+}
+
+QPushButton#btnReturnHome
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top:1px solid #797979;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    border-bottom: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #868686,
+                                                                        stop:1 #6e6e6e);
+}
+
+QPushButton#btnReturnHome:hover,QPushButton#btnReturnHome:pressed
+{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top:1px solid #797979;
+    border-left:1px solid #797979;
+    border-right:1px solid #797979;
+    border-bottom: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,
+                                                                        stop:0 #04D7D7,
+                                                                        stop:1 #018888);
+}
+
+CalibrationWidget HBoardPushButton
+{
+    color:#FFFFFF;
+    background:transparent;
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+}
+
+CalibrationWidget HBoardPushButton:hover,CalibrationWidget HBoardPushButton:checked
+{
+    color:#FFFFFF;
+    background:transparent;
+    font: normal bold 16px "Noto Sans S Chinese Medium";
+}
+
+CalibrationWidget HBoardPushButton:disabled
+{
+    color:#777777;
+    background:transparent;
+    font: normal normal 16px "Noto Sans S Chinese Medium";
+}
+
+#DebugButtonBoxWidget QPushButton
+{
+    border-radius: 4px;
+    border: 0;
+    color:#000000;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #B2B2B2,
+                                                                        stop:1 #808080);
+}
+
+#DebugButtonBoxWidget QPushButton:hover,DebugButtonBoxWidget QPushButton:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#FFFFFF;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+#DebugButtonBoxWidget QPushButton:disabled
+{
+    border-radius: 4px;
+    border: 0;
+    color:#777777;
+    background-color: #626262;
+}
+
+#DebugButtonBoxWidget
+{
+    background:#484848;
+}
+#CalibrationChamberTable #chamber2
+{
+    border-left: 1px solid rgb(100, 100, 100);
+    border-right: 1px solid rgb(100, 100, 100);
+}
+
+#CalibrationChamberTable #rightWidget
+{
+    border-left: 1px solid #484848;
+}
+
+#CalibrationChamberTable QSpinBox,#CalibrationChamberTable QDoubleSpinBox
+{
+    border-radius: 4px;
+    border: 1px solid rgb(255, 255, 255);
+    background-color: #D9D9D9;
+}
+
+#CalibrationChamberTable QSpinBox:up-button,#CalibrationChamberTable QDoubleSpinBox:up-button
+{
+    subcontrol-origin:border;
+    subcontrol-position:right;
+    image: url(:/res/ico/increase.png);
+    width: 28px;
+    height: 28px;
+    margin-right:1px;
+    margin-top:1px;
+    background-color: #BDBDBD;
+}
+
+#CalibrationChamberTable QSpinBox:up-button:hover,#CalibrationChamberTable QDoubleSpinBox:up-button:hover
+{
+    background-color:rgb(255,255,255);
+}
+
+#CalibrationChamberTable QSpinBox:down-button,#CalibrationChamberTable QDoubleSpinBox:down-button
+{
+    subcontrol-origin:border;
+    subcontrol-position:left;
+    image: url(:/res/ico/reduce.png);
+    width: 28px;
+    height: 28px;
+    margin-left:1px;
+    margin-top:1px;
+        background-color: #BDBDBD;
+}
+
+#CalibrationChamberTable QSpinBox:down-button:hover,#CalibrationChamberTable QDoubleSpinBox:down-button:hover
+{
+    background-color:rgba(255,255,255);
+}
+
+HTK_PCRProcessWidget
+{
+    background-color:transparent;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+HTK_StepWidget
+{
+background-color:transparent;
+}
+
+HTK_StepWidget[checked=true]
+{
+border: 3px solid #00BBBB;
+}
+
+HTK_StepWidget[checked=false]
+{
+border-right: 1px solid rgb(255, 255, 255);
+}
+
+HTK_StepWidget QLabel
+{
+color:#FFFFFF;
+}
+
+HTK_StageWidget{
+background-color:transparent;
+color:#FFFFFF;
+border: 1px solid rgb(255, 255, 255);
+}
+
+HTK_StageWidget #cycleWidget{
+background-color:transparent;
+border-top: 1px solid rgb(255, 255, 255);
+border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+HTK_StageWidget[checked=true]
+{
+border: 3px solid #00BBBB;
+}
+
+HTK_StageWidget[checked=false]
+{
+border: 1px solid rgb(255, 255, 255);
+}
+
+
+
+QScrollArea #scrollAreaWidgetContents
+{
+background-color:#666666;
+}
+
+
+PcrStepTempAndTime
+{
+background-color:transparent;
+}
+QGroupBox {
+background-color:#535353;
+        border: 2px dashed gray;
+        border-radius: 4px;
+        margin-top: 10px;
+}
+QGroupBox::title {
+        font-size: 18px;
+        color: #0AEEEE;
+        top: -10px;
+        left: 20px;
+        font: normal bold 16px "Noto Sans S Chinese Medium";
+}
+
+/*********用户管理模块 日志模块******************/
+QWidget #PasswordWidget, #AccountMngerWidget, #ErrorLogWidget, #OperateLogWidget, #TestLogWidget{
+    background-color:#535353;
+    border: 1px solid #CECECE;
+    border-radius:4px;
+}
+QPushButton#UserQueryBtn, #LogSearchBtn{
+    image: url(:/res/ico/search.png);
+}
+QPushButton#UserDeleteBtn{
+    qproperty-icon:url(:/res/ico/delete.png);
+}
+QPushButton#UserChangeBtn{
+    qproperty-icon:url(:/res/ico/Reset.png);
+}
+
+QPushButton#ClearLogBtn, #ExportLogBtn, #LogExportBtn{
+    qproperty-icon:url(:/res/ico/export.png);
+}
+
+QPushButton#UserQueryBtn, #UserDeleteBtn, #UserChangeBtn, #ClearLogBtn, #ExportLogBtn, #LogExportBtn, #LogSearchBtn
+{
+    border-radius: 4px;
+    border: 0;
+    color: #646464;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #DFDFDF,
+                                                                        stop:1 #B2B2B2);
+}
+QPushButton#UserQueryBtn:hover, #UserDeleteBtn:hover, #UserChangeBtn:hover, #ClearLogBtn:hover, #ExportLogBtn:hover, #LogExportBtn:hover, #LogSearchBtn:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#UserQueryBtn:pressed, #UserDeleteBtn:pressed, #UserChangeBtn:pressed, #ClearLogBtn:pressed, #ExportLogBtn:pressed, #LogExportBtn:pressed, #LogSearchBtn:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+QTableWidget#UserTbWgt, #LogTbWgt{
+    alternate-background-color: #4E5757;
+    background: #535353;
+    gridline-color: #797979;
+}
+QCheckBox::indicator{
+    width: 35px;
+    height: 35px;
+}
+QCheckBox::indicator:unchecked{
+    image:url(:/res/ico/check box.png);
+}
+QCheckBox::indicator:checked{
+    image:url(:/res/ico/check box-1.png);
+}
+
+/***********添加新用户弹窗***************/
+QDialog#AddAccountDialog, #HPromptNormalDlg{
+    background-color: #6a6a6a;
+    border: 2px solid #bdbdbd;
+    border-radius: 8px;
+}
+QWidget#PromptTitleWgt{
+    background-color:qlineargradient(x1:0, x2:0, y1:0, y2:1,
+    stop: 0 #5e5e5e,
+    stop: 1 #6e6e6e);
+    Margin-top: 3px;
+    Margin-left: 3px;
+    Margin-right: 3px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border: 1px solid #5f5f5f;
+}
+QLabel#PromptTitleLb{
+    color: #fffbff;
+    font-size: 25px;
+}
+QLabel#AddUserAcountLb, #AddUserAutuLb, #AddUserPromptLb{
+    color: #e7e7e7;
+    font-size: 22px;
+}
+/***************校准调试模块******************/
+
+CalibrationWidget .QPushButton,TestWidget QPushButton
+{
+    border-radius: 4px;
+    border: 0;
+    color: #000000;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #DDDDDD,
+                                                                        stop:1 #9D9D9D);
+}
+
+CalibrationWidget .QPushButton:hover,TestWidget QPushButton:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+CalibrationWidget .QPushButton:pressed,TestWidget QPushButton:pressed,TestWidget QPushButton:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+CalibrationWidget .QPushButton:disabled,TestWidget QPushButton:disabled,TestWidget QPushButton:disabled
+{
+    border-radius: 4px;
+    border: 0;
+    color:#CACACA;
+    background-color:#DFDFDF
+}
+
+QPushButton#btnSave,CalibrationWidget QWidget#rightWidget QPushButton#btnSave
+{
+    border-radius: 4px;
+    border: 0;
+    color: #ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #008282);
+}
+
+QPushButton#btnSave:hover,CalibrationWidget QWidget#rightWidget QPushButton#btnSave:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#btnSave:pressed,CalibrationWidget QWidget#rightWidget QPushButton#btnSave:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+/***************弹窗提示界面******************/
+QLabel#PromptWordLb{
+    font-size: 24px;
+    color: #fffbff;;
+}
+QLabel#IconLb{
+    border-image: url(:/res/ico/fault.png);
+}
+QWidget#PromptNormalWgt{
+    border: none;
+}
+
+/*****************pcr相关************************/
+HTK_PCRProcessWidget
+{
+    background-color: transparent;
+    border: 1px solid rgb(255, 255, 255)
+}
+
+QPushButton#btnText
+{
+    color: rgb(64, 158, 255);
+    font-size: 16px;
+}
+
+QPushButton#btnText:hover
+{
+    background-color: rgb(100, 100, 100);
+    border-radius: 5px;
+}
+
+#PcrCheckWidget
+{
+    background-color:#535353;
+    border: 1px solid #CECECE;
+    border-radius:4px;
+}
+
+/*****************方案管理页面********************/
+QTableWidget#schemeTableWidget{
+    alternate-background-color: #4E5757;
+    background: #535353;
+    gridline-color: #797979;
+}
+QCheckBox::indicator{
+    width: 35px;
+    height: 35px;
+}
+QCheckBox::indicator:unchecked{
+    image:url(:/res/ico/check box.png);
+}
+QCheckBox::indicator:checked{
+    image:url(:/res/ico/check box-1.png);
+}
+QPushButton#btnDelete{
+    qproperty-icon:url(:/res/ico/delete.png);
+}
+QPushButton#btnCheck{
+    qproperty-icon:url(:/res/ico/search.png);
+}
+QPushButton#btnDelete, #btnCheck
+{
+    border-radius: 4px;
+    border: 0;
+    color: #646464;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #DFDFDF,
+                                                                        stop:1 #B2B2B2);
+}
+QPushButton#btnDelete:hover, #btnCheck:hover
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #00AEAE,
+                                                                        stop:1 #006C6C);
+}
+
+QPushButton#btnDelete:pressed, #btnCheck:pressed
+{
+    border-radius: 4px;
+    border: 0;
+    color:#ffffff;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                        stop:0 #008787,
+                                                                        stop:1 #007373);
+}
+
+/*********************************日历QCalendarWidget样式******************************/
+
+QCalendarWidget QWidget#qt_calendar_navigationbar
+{
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 #EBEEF6, stop:1 #FAFAFA);
+    border: 1px solid #d1d2d3;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton:hover
+{
+    color: #343536;
+}
+
+QCalendarWidget QToolButton#qt_calendar_yearbutton:hover
+{
+    color: #343536;
+}
+
+QCalendarWidget QToolButton#qt_calendar_calendarview
+{
+    background-color: #ff4588;
+}
+
+QCalendarWidget QToolButton
+{
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+    color: #666666;
+    height: 33px;
+}
+
+QCalendarWidget QSpinBox
+{
+    color: #666666;
+    background-color: #f1f2f3;
+    selection-background-color: rgb(136, 136, 136);
+    selection-color: rgb(255, 255, 255);
+}
+
+QCalendarWidget QWidget
+{
+    alternate-background-color: rgb(237, 240, 244);
+}
+
+QCalendarWidget QAbstractItemView:enabled
+{
+    color: rgb(66, 66, 66);
+    background-color: rgb(237,240,244);
+    selection-background-color: rgb(128, 128, 128);
+    selection-color: rgb(0, 225, 0);
+}
+
+QCalendarWidget QAbstractItemView:!enabled
+{
+    color: rgb(168, 168, 168);
+    background-color: rgb(237, 240, 244);
+}
+
+QCalendarWidget QToolButton#qt_calendar_prevmonth
+{
+    background-color: transparent;
+    qproperty-icon: url(:/res/ico/left.png);
+}
+
+QCalendarWidget QToolButton#qt_calendar_nextmonth
+{
+    background-color:transparent;
+    qproperty-icon: url(:/res/ico/right.png);
+}
+
+/*************************************QScrollArea样式***************************************/
+QScrollArea
+{
+    background: #535353; /* 设定滚动区域的背景颜色 */
+}
+
+/* 移除滚动条整体样式 */
+QScrollBar:vertical
+{
+    border: none; /* 移除边框 */
+    background: transparent; /* 设定滚动条背景颜色 */
+    width: 10px; /* 设定滚动条宽度 */
+    margin: 0px 0px 0px 0px; /* 移除滚动条和滚动区域之间的间隙 */
+}
+
+/* 移除滚动条滑块样式 */
+QScrollBar::handle:vertical
+{
+    background: #424242; /* 设定滑块的背景颜色 */
+    min-height: 50px; /* 设定滑块的最小高度 */
+    border-radius: 5px; /* 设定滑块的圆角 */
+    border: 1px solid #bebebe;
+}
+
+/* 移除滚动条上下的按钮 */
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical
+{
+    border: none;
+    background: none;
+    height: 0px;
+}
+
+/* 移除滚动条上下按钮的箭头 */
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical
+{
+    width: 0px;
+    height: 0px;
+    background: none;
+}
+
+/* 在滚动条滑块上面和下面的空间中不显示任何东西 */
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical
+{
+    background: none;
+}
+
+/****************************控制台***************************/
+#ProcessMonitorWidget #topWidget, #WorkflowViewerWidget #topWidget
+{
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,
+                                                                    stop:0 rgb(107,107,107),
+                                                                    stop:1 rgb(94,94,94));
+}
+
+#ProcessMonitorWidget #contentWidget, #WorkflowViewerWidget #topWidget
+{
+    background-color:rgb(106,106,106);
+}
